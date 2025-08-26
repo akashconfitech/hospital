@@ -1,0 +1,8 @@
+flask
+pyodbc
+openai
+langchain
+langchain-community
+sqlalchemy
+python-dotenv
+langchain-openai
